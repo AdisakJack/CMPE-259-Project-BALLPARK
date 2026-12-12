@@ -7,6 +7,8 @@ Ask an MLB question in plain English. B.A.L.L.P.A.R.K. is a Gemini-powered assis
 Built as an individual project for CMPE 259. It runs end to end in a single Google Colab notebook, including a Gradio chat app and an evaluation harness.
 
 [Colab Link](https://colab.research.google.com/drive/1BtD5w1MMmLbvh2oYXXNQWtQUg2KpkCyd)
+
+
 [Demo Video](https://drive.google.com/file/d/1j-eU-KduXWtIMIRjougroyz_2FexMDvK/view?usp=sharing)
 
 ---
