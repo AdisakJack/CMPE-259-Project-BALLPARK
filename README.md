@@ -9,7 +9,7 @@ Built as an individual project for CMPE 259. It runs end to end in a single Goog
 [Colab Link](https://colab.research.google.com/drive/1BtD5w1MMmLbvh2oYXXNQWtQUg2KpkCyd)
 
 
-[Demo Video](https://drive.google.com/file/d/1j-eU-KduXWtIMIRjougroyz_2FexMDvK/view?usp=sharing)
+[Demo Video](https://drive.google.com/file/d/1hyrkjgOQXmkqfH5sOZzlKSNq8YRWFQq1/view?usp=sharing)
 
 ---
 
